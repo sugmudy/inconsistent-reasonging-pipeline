@@ -1,0 +1,15 @@
+name: qwen3_14b
+
+model_path: /root/autodl-tmp/models/Qwen3-14B
+
+load:
+  torch_dtype: bfloat16
+  device_map: auto
+  trust_remote_code: true
+
+generate:
+  max_new_tokens: 256
+  do_sample: false
+  temperature: null
+  top_p: null
+  top_k: null

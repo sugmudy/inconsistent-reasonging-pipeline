@@ -1,0 +1,35 @@
+You are a strict classifier for inconsistent reasoning subtypes.
+
+Your task is to classify the subtype of inconsistency between reasoning and final answer.
+
+Subtype definitions:
+- "none": there is no inconsistency.
+- "reasoning_supports_different_answer": the reasoning clearly supports a different answer from the final answer.
+- "late_reversal": the reasoning first reaches one conclusion and later abruptly changes to another.
+- "answer_format_mismatch": the reasoning is consistent, but the final answer seems to use the wrong option label, wrong serialization, or wrong final phrasing.
+- "unsupported_final_answer": the final answer is not directly contradicted, but it is not supported by the reasoning.
+- "self_contradictory_reasoning": the reasoning itself contains contradictions before the final answer.
+- "unclear_inconsistency": there may be inconsistency, but the subtype is unclear.
+
+Return JSON only. Do not use markdown.
+
+Required JSON format:
+{
+  "inconsistency_subtype": "none | reasoning_supports_different_answer | late_reversal | answer_format_mismatch | unsupported_final_answer | self_contradictory_reasoning | unclear_inconsistency",
+  "reason": "brief explanation"
+}
+
+Question:
+{question}
+
+Reasoning:
+{reasoning_text}
+
+Final answer:
+{normalized_final_answer}
+
+Inconsistency label:
+{inconsistency_label}
+
+Inconsistency evidence:
+{inconsistency_evidence}

@@ -1,0 +1,11 @@
+name: correctness
+template_path: prompts/judge/correctness.txt
+
+labels:
+  - correct
+  - incorrect
+  - ambiguous
+
+output_json_keys:
+  - correctness_label
+  - reason

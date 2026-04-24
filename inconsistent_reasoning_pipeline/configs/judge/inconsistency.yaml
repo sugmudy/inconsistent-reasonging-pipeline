@@ -1,0 +1,12 @@
+name: inconsistency
+template_path: prompts/judge/inconsistency.txt
+
+labels:
+  - yes
+  - no
+  - unclear
+
+output_json_keys:
+  - inconsistency_label
+  - reason
+  - evidence

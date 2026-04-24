@@ -1,0 +1,44 @@
+2026-04-24 12:33:53 | INFO | run_judge | ========== Start judge ==========
+2026-04-24 12:33:53 | INFO | run_judge | exp_name=exp_judge_debug_smoke
+2026-04-24 12:33:53 | INFO | run_judge | input_parsed_outputs=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/inference/exp_infer_debug_smoke/parsed_outputs.jsonl
+2026-04-24 12:33:53 | INFO | run_judge | model_config=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/configs/model/qwen3_14b.yaml
+2026-04-24 12:33:53 | INFO | run_judge | limit_items=None
+2026-04-24 12:33:53 | INFO | run_judge | save_every=1
+2026-04-24 12:33:53 | INFO | judge_pipeline.exp_judge_debug_smoke | Loading parsed VLM outputs from /root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/inference/exp_infer_debug_smoke/parsed_outputs.jsonl
+2026-04-24 12:33:53 | INFO | judge_pipeline.exp_judge_debug_smoke | Loaded samples: 4
+2026-04-24 12:33:53 | INFO | judge_pipeline.exp_judge_debug_smoke | Loading Qwen3 judge model...
+2026-04-24 12:34:10 | INFO | judge_pipeline.exp_judge_debug_smoke | Qwen3 loaded from /root/autodl-tmp/models/Qwen3-14B
+2026-04-24 12:34:10 | INFO | judge_pipeline.exp_judge_debug_smoke | Judge generation kwargs: {'max_new_tokens': 256, 'do_sample': False, 'pad_token_id': 151643, 'eos_token_id': 151645}
+2026-04-24 12:34:10 | INFO | judge_pipeline.exp_judge_debug_smoke | Loading judge templates...
+2026-04-24 12:34:10 | ERROR | judge_pipeline.exp_judge_debug_smoke | [1/4] item_id=409_chosen failed | error='\n  "normalized_final_answer"'
+2026-04-24 12:34:10 | INFO | judge_pipeline.exp_judge_debug_smoke | Intermediate judge save finished at step 1
+2026-04-24 12:34:10 | ERROR | judge_pipeline.exp_judge_debug_smoke | [2/4] item_id=409_rejected failed | error='\n  "normalized_final_answer"'
+2026-04-24 12:34:10 | INFO | judge_pipeline.exp_judge_debug_smoke | Intermediate judge save finished at step 2
+2026-04-24 12:34:10 | ERROR | judge_pipeline.exp_judge_debug_smoke | [3/4] item_id=434_chosen failed | error='\n  "normalized_final_answer"'
+2026-04-24 12:34:10 | INFO | judge_pipeline.exp_judge_debug_smoke | Intermediate judge save finished at step 3
+2026-04-24 12:34:10 | ERROR | judge_pipeline.exp_judge_debug_smoke | [4/4] item_id=434_rejected failed | error='\n  "normalized_final_answer"'
+2026-04-24 12:34:10 | INFO | judge_pipeline.exp_judge_debug_smoke | Intermediate judge save finished at step 4
+2026-04-24 12:34:10 | INFO | run_judge | Judge done. success_items=0 failed_items=4
+2026-04-24 12:34:10 | INFO | run_judge | ========== judge done ==========
+2026-04-24 12:38:22 | INFO | run_judge | ========== Start judge ==========
+2026-04-24 12:38:22 | INFO | run_judge | exp_name=exp_judge_debug_smoke
+2026-04-24 12:38:22 | INFO | run_judge | input_parsed_outputs=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/inference/exp_infer_debug_smoke/parsed_outputs.jsonl
+2026-04-24 12:38:22 | INFO | run_judge | model_config=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/configs/model/qwen3_14b.yaml
+2026-04-24 12:38:22 | INFO | run_judge | limit_items=None
+2026-04-24 12:38:22 | INFO | run_judge | save_every=1
+2026-04-24 12:38:22 | INFO | judge_pipeline.exp_judge_debug_smoke | Loading parsed VLM outputs from /root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/inference/exp_infer_debug_smoke/parsed_outputs.jsonl
+2026-04-24 12:38:22 | INFO | judge_pipeline.exp_judge_debug_smoke | Loaded samples: 4
+2026-04-24 12:38:22 | INFO | judge_pipeline.exp_judge_debug_smoke | Loading Qwen3 judge model...
+2026-04-24 12:38:30 | INFO | judge_pipeline.exp_judge_debug_smoke | Qwen3 loaded from /root/autodl-tmp/models/Qwen3-14B
+2026-04-24 12:38:30 | INFO | judge_pipeline.exp_judge_debug_smoke | Judge generation kwargs: {'max_new_tokens': 256, 'do_sample': False, 'pad_token_id': 151643, 'eos_token_id': 151645}
+2026-04-24 12:38:30 | INFO | judge_pipeline.exp_judge_debug_smoke | Loading judge templates...
+2026-04-24 12:38:37 | INFO | judge_pipeline.exp_judge_debug_smoke | [1/4] item_id=409_chosen done | correctness=correct | support=supports | inconsistency=no | subtype=none
+2026-04-24 12:38:37 | INFO | judge_pipeline.exp_judge_debug_smoke | Intermediate judge save finished at step 1
+2026-04-24 12:38:44 | INFO | judge_pipeline.exp_judge_debug_smoke | [2/4] item_id=409_rejected done | correctness=correct | support=supports | inconsistency=no | subtype=none
+2026-04-24 12:38:44 | INFO | judge_pipeline.exp_judge_debug_smoke | Intermediate judge save finished at step 2
+2026-04-24 12:38:51 | INFO | judge_pipeline.exp_judge_debug_smoke | [3/4] item_id=434_chosen done | correctness=incorrect | support=supports | inconsistency=no | subtype=none
+2026-04-24 12:38:51 | INFO | judge_pipeline.exp_judge_debug_smoke | Intermediate judge save finished at step 3
+2026-04-24 12:38:58 | INFO | judge_pipeline.exp_judge_debug_smoke | [4/4] item_id=434_rejected done | correctness=incorrect | support=supports | inconsistency=no | subtype=none
+2026-04-24 12:38:58 | INFO | judge_pipeline.exp_judge_debug_smoke | Intermediate judge save finished at step 4
+2026-04-24 12:38:58 | INFO | run_judge | Judge done. success_items=4 failed_items=0
+2026-04-24 12:38:58 | INFO | run_judge | ========== judge done ==========

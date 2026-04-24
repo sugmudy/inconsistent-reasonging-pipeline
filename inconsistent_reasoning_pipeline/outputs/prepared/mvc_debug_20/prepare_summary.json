@@ -1,0 +1,52 @@
+{
+  "dataset_name": "mvc_debug_20",
+  "config_path": "configs/dataset/mvc_debug_20.yaml",
+  "raw_summary": {
+    "raw_json_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/data/mvc_countercurate_only.json",
+    "dataset_root": "/root/autodl-tmp/projects/mvc_data/s-vco-main",
+    "total_records": 10284,
+    "missing_field_records": 0,
+    "invalid_image_records": 0,
+    "total_chosen_images": 10284,
+    "total_rejected_images": 10284,
+    "bad_field_examples": [],
+    "bad_image_examples": []
+  },
+  "expand_summary": {
+    "raw_pair_count": 10284,
+    "expanded_item_count": 20568,
+    "expanded_pair_count": 10284,
+    "dropped_pairs": 0,
+    "drop_reasons_examples": [],
+    "image_pick_strategy": "first_only"
+  },
+  "sampling_summary": {
+    "sampling_enabled": true,
+    "requested_pair_sample_size": 20,
+    "actual_sampled_pair_count": 20,
+    "actual_sampled_item_count": 40,
+    "seed": 42
+  },
+  "pair_index_summary": {
+    "pair_count": 20,
+    "incomplete_pairs": [],
+    "incomplete_pair_count": 0
+  },
+  "processed_stats": {
+    "item_count": 40,
+    "pair_count": 20,
+    "chosen_count": 20,
+    "rejected_count": 20,
+    "avg_question_char_len": 79.05,
+    "avg_answer_char_len": 64.78,
+    "max_question_char_len": 141,
+    "min_question_char_len": 52,
+    "max_answer_char_len": 127,
+    "min_answer_char_len": 33
+  },
+  "final_outputs": {
+    "jsonl": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/data/processed/mvc_expanded_debug_20.jsonl",
+    "pair_index_json": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/data/processed/mvc_expanded_debug_20_pair_index.json",
+    "sampled_pair_ids_json": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/data/sampled/mvc_debug_20_pair_ids.json"
+  }
+}

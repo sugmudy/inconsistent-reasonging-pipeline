@@ -1,0 +1,16 @@
+name: exp_judge_debug_smoke
+
+input_parsed_outputs: outputs/inference/exp_infer_debug_smoke/parsed_outputs.jsonl
+
+model_config_path: configs/model/qwen3_14b.yaml
+
+judge_configs:
+  answer_extract: configs/judge/answer_extract.yaml
+  correctness: configs/judge/correctness.yaml
+  support: configs/judge/support.yaml
+  inconsistency: configs/judge/inconsistency.yaml
+  subtype: configs/judge/subtype.yaml
+
+runtime:
+  limit_items: null
+  save_every: 1

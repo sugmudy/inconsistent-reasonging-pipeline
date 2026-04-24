@@ -1,0 +1,17 @@
+{
+  "experiment_name": "exp_judge_debug_smoke",
+  "input_parsed_outputs": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/inference/exp_infer_debug_smoke/parsed_outputs.jsonl",
+  "judge_model_path": "/root/autodl-tmp/models/Qwen3-14B",
+  "total_items": 4,
+  "success_items": 4,
+  "failed_items": 0,
+  "output_files": {
+    "answer_extract": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/judge/exp_judge_debug_smoke/answer_extract.jsonl",
+    "correctness": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/judge/exp_judge_debug_smoke/correctness.jsonl",
+    "support": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/judge/exp_judge_debug_smoke/support.jsonl",
+    "inconsistency": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/judge/exp_judge_debug_smoke/inconsistency.jsonl",
+    "subtype": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/judge/exp_judge_debug_smoke/subtype.jsonl",
+    "merged_judgements": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/judge/exp_judge_debug_smoke/merged_judgements.jsonl",
+    "failed_judgements": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/judge/exp_judge_debug_smoke/failed_judgements.jsonl"
+  }
+}

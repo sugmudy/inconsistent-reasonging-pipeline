@@ -1,0 +1,7 @@
+name: answer_extract
+template_path: prompts/judge/answer_extract.txt
+
+output_json_keys:
+  - normalized_final_answer
+  - confidence
+  - reason

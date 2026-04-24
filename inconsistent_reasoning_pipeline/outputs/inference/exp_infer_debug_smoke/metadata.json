@@ -1,0 +1,21 @@
+{
+  "experiment_name": "exp_infer_debug_smoke",
+  "dataset_jsonl_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/data/processed/mvc_expanded_debug_20.jsonl",
+  "model_path": "/root/autodl-tmp/models/Qwen2.5-VL-7B-Instruct",
+  "prompt_name": "standard_cot",
+  "generation_name": "greedy",
+  "generation_kwargs": {
+    "max_new_tokens": 384,
+    "do_sample": false,
+    "pad_token_id": 151643,
+    "eos_token_id": 151645
+  },
+  "total_items": 4,
+  "success_items": 4,
+  "failed_items": 0,
+  "output_files": {
+    "raw_outputs": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/inference/exp_infer_debug_smoke/raw_outputs.jsonl",
+    "parsed_outputs": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/inference/exp_infer_debug_smoke/parsed_outputs.jsonl",
+    "failed_samples": "/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/inference/exp_infer_debug_smoke/failed_samples.jsonl"
+  }
+}

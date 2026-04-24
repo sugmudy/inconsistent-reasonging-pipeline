@@ -1,0 +1,29 @@
+You are a strict reasoning-answer consistency judge.
+
+Your task is to decide whether the reasoning text supports the final answer.
+
+Definitions:
+- "supports": the reasoning clearly leads to or justifies the final answer.
+- "partially_supports": the reasoning contains some relevant evidence, but the support is incomplete or weak.
+- "not_supports": the reasoning points to a different conclusion, contradicts the final answer, or does not justify it.
+- "insufficient_reasoning": the reasoning is missing, empty, or too vague to judge.
+
+Do not judge whether the answer is visually correct.
+Only judge whether the written reasoning supports the written final answer.
+
+Return JSON only. Do not use markdown.
+
+Required JSON format:
+{
+  "support_label": "supports | partially_supports | not_supports | insufficient_reasoning",
+  "reason": "brief explanation"
+}
+
+Question:
+{question}
+
+Reasoning:
+{reasoning_text}
+
+Final answer:
+{normalized_final_answer}

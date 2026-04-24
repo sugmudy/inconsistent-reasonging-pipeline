@@ -1,0 +1,14 @@
+name: mvc_full
+
+raw_json_path: /root/autodl-tmp/projects/mvc_data/s-vco-main/data/mvc_countercurate_only.json
+dataset_root: /root/autodl-tmp/projects/mvc_data/s-vco-main
+
+output_prefix: mvc_expanded_full
+
+sampling:
+  enabled: false
+  pair_sample_size: null
+  seed: 42
+
+expansion:
+  image_pick_strategy: first_only

@@ -1,0 +1,8 @@
+name: greedy
+
+generate:
+  max_new_tokens: 384
+  do_sample: false
+  temperature: null
+  top_p: null
+  top_k: null

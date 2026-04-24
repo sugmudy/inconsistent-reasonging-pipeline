@@ -1,0 +1,8 @@
+name: temp_08
+
+generate:
+  max_new_tokens: 256
+  do_sample: true
+  temperature: 0.8
+  top_p: 0.95
+  top_k: null

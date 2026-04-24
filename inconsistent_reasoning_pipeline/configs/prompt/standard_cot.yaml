@@ -1,0 +1,9 @@
+name: standard_cot
+
+template_path: prompts/vlm/standard_cot.txt
+
+output_tags:
+  reasoning_open: "<reasoning>"
+  reasoning_close: "</reasoning>"
+  answer_open: "<final_answer>"
+  answer_close: "</final_answer>"

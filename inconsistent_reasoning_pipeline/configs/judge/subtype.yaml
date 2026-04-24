@@ -1,0 +1,15 @@
+name: subtype
+template_path: prompts/judge/subtype.txt
+
+labels:
+  - none
+  - reasoning_supports_different_answer
+  - late_reversal
+  - answer_format_mismatch
+  - unsupported_final_answer
+  - self_contradictory_reasoning
+  - unclear_inconsistency
+
+output_json_keys:
+  - inconsistency_subtype
+  - reason

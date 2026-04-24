@@ -1,0 +1,11 @@
+{
+  "raw_json_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/data/mvc_countercurate_only.json",
+  "dataset_root": "/root/autodl-tmp/projects/mvc_data/s-vco-main",
+  "total_records": 10284,
+  "missing_field_records": 0,
+  "invalid_image_records": 0,
+  "total_chosen_images": 10284,
+  "total_rejected_images": 10284,
+  "bad_field_examples": [],
+  "bad_image_examples": []
+}

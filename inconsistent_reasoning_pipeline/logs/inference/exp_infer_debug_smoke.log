@@ -1,0 +1,44 @@
+2026-04-24 11:26:24 | INFO | run_inference | ========== Start inference ==========
+2026-04-24 11:26:24 | INFO | run_inference | exp_name=exp_infer_debug_smoke
+2026-04-24 11:26:24 | INFO | run_inference | dataset_jsonl=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/data/processed/mvc_expanded_debug_20.jsonl
+2026-04-24 11:26:24 | INFO | run_inference | model_config=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/configs/model/qwen25vl7b.yaml
+2026-04-24 11:26:24 | INFO | run_inference | prompt_config=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/configs/prompt/standard_cot.yaml
+2026-04-24 11:26:24 | INFO | run_inference | generation_config=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/configs/generation/greedy.yaml
+2026-04-24 11:26:24 | INFO | run_inference | limit_items=4
+2026-04-24 11:26:24 | INFO | run_inference | save_every=2
+2026-04-24 11:26:24 | INFO | run_vlm_batch.exp_infer_debug_smoke | Loading dataset from /root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/data/processed/mvc_expanded_debug_20.jsonl
+2026-04-24 11:26:24 | INFO | run_vlm_batch.exp_infer_debug_smoke | Dataset loaded. item_count=4
+2026-04-24 11:26:24 | INFO | run_vlm_batch.exp_infer_debug_smoke | Loading model...
+2026-04-24 11:26:34 | INFO | run_vlm_batch.exp_infer_debug_smoke | Model loaded from /root/autodl-tmp/models/Qwen2.5-VL-7B-Instruct
+2026-04-24 11:26:34 | INFO | run_vlm_batch.exp_infer_debug_smoke | Loading prompt template...
+2026-04-24 11:26:34 | INFO | run_vlm_batch.exp_infer_debug_smoke | Generation kwargs: {'max_new_tokens': 256, 'do_sample': False, 'pad_token_id': 151643, 'eos_token_id': 151645}
+2026-04-24 11:26:38 | INFO | run_vlm_batch.exp_infer_debug_smoke | [1/4] item_id=409_chosen done | side=chosen | parse_status=missing_final_answer | time=3.7749s
+2026-04-24 11:26:41 | INFO | run_vlm_batch.exp_infer_debug_smoke | [2/4] item_id=409_rejected done | side=rejected | parse_status=missing_final_answer | time=3.1469s
+2026-04-24 11:26:41 | INFO | run_vlm_batch.exp_infer_debug_smoke | Intermediate save finished at step 2
+2026-04-24 11:26:43 | INFO | run_vlm_batch.exp_infer_debug_smoke | [3/4] item_id=434_chosen done | side=chosen | parse_status=missing_final_answer | time=2.1638s
+2026-04-24 11:26:45 | INFO | run_vlm_batch.exp_infer_debug_smoke | [4/4] item_id=434_rejected done | side=rejected | parse_status=missing_final_answer | time=2.1039s
+2026-04-24 11:26:45 | INFO | run_vlm_batch.exp_infer_debug_smoke | Intermediate save finished at step 4
+2026-04-24 11:26:45 | INFO | run_inference | Inference done. success_items=4 failed_items=0
+2026-04-24 11:26:45 | INFO | run_inference | ========== inference done ==========
+2026-04-24 11:41:06 | INFO | run_inference | ========== Start inference ==========
+2026-04-24 11:41:06 | INFO | run_inference | exp_name=exp_infer_debug_smoke
+2026-04-24 11:41:06 | INFO | run_inference | dataset_jsonl=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/data/processed/mvc_expanded_debug_20.jsonl
+2026-04-24 11:41:06 | INFO | run_inference | model_config=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/configs/model/qwen25vl7b.yaml
+2026-04-24 11:41:06 | INFO | run_inference | prompt_config=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/configs/prompt/standard_cot.yaml
+2026-04-24 11:41:06 | INFO | run_inference | generation_config=/root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/configs/generation/greedy.yaml
+2026-04-24 11:41:06 | INFO | run_inference | limit_items=4
+2026-04-24 11:41:06 | INFO | run_inference | save_every=2
+2026-04-24 11:41:06 | INFO | run_vlm_batch.exp_infer_debug_smoke | Loading dataset from /root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/data/processed/mvc_expanded_debug_20.jsonl
+2026-04-24 11:41:06 | INFO | run_vlm_batch.exp_infer_debug_smoke | Dataset loaded. item_count=4
+2026-04-24 11:41:06 | INFO | run_vlm_batch.exp_infer_debug_smoke | Loading model...
+2026-04-24 11:41:12 | INFO | run_vlm_batch.exp_infer_debug_smoke | Model loaded from /root/autodl-tmp/models/Qwen2.5-VL-7B-Instruct
+2026-04-24 11:41:12 | INFO | run_vlm_batch.exp_infer_debug_smoke | Loading prompt template...
+2026-04-24 11:41:12 | INFO | run_vlm_batch.exp_infer_debug_smoke | Generation kwargs: {'max_new_tokens': 384, 'do_sample': False, 'pad_token_id': 151643, 'eos_token_id': 151645}
+2026-04-24 11:41:14 | INFO | run_vlm_batch.exp_infer_debug_smoke | [1/4] item_id=409_chosen done | side=chosen | parse_status=ok_with_fallback | time=2.0505s
+2026-04-24 11:41:16 | INFO | run_vlm_batch.exp_infer_debug_smoke | [2/4] item_id=409_rejected done | side=rejected | parse_status=ok_with_fallback | time=2.1707s
+2026-04-24 11:41:16 | INFO | run_vlm_batch.exp_infer_debug_smoke | Intermediate save finished at step 2
+2026-04-24 11:41:17 | INFO | run_vlm_batch.exp_infer_debug_smoke | [3/4] item_id=434_chosen done | side=chosen | parse_status=ok | time=1.0900s
+2026-04-24 11:41:18 | INFO | run_vlm_batch.exp_infer_debug_smoke | [4/4] item_id=434_rejected done | side=rejected | parse_status=ok | time=1.2188s
+2026-04-24 11:41:18 | INFO | run_vlm_batch.exp_infer_debug_smoke | Intermediate save finished at step 4
+2026-04-24 11:41:19 | INFO | run_inference | Inference done. success_items=4 failed_items=0
+2026-04-24 11:41:19 | INFO | run_inference | ========== inference done ==========

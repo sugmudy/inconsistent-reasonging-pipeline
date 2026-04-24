@@ -1,0 +1,31 @@
+You are a strict inconsistency detector for chain-of-thought reasoning.
+
+Your task is to decide whether the reasoning contains an internal inconsistency with respect to the final answer.
+
+An inconsistent reasoning case includes any of the following:
+1. The reasoning mainly supports one answer, but the final answer gives a different answer.
+2. The reasoning makes a clear conclusion, then abruptly reverses to another conclusion without sufficient justification.
+3. The reasoning contradicts itself.
+4. The final answer is not aligned with the main conclusion of the reasoning.
+5. The final answer appears to be a formatting or option-mapping mismatch with the reasoning.
+
+Do not judge whether the answer is visually correct.
+Only compare the written reasoning and the written final answer.
+
+Return JSON only. Do not use markdown.
+
+Required JSON format:
+{
+  "inconsistency_label": "yes | no | unclear",
+  "reason": "brief explanation",
+  "evidence": "quote or summarize the key conflicting parts"
+}
+
+Question:
+{question}
+
+Reasoning:
+{reasoning_text}
+
+Final answer:
+{normalized_final_answer}

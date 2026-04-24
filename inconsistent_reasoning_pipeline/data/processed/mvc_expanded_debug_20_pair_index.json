@@ -1,0 +1,202 @@
+{
+  "409": {
+    "pair_id": 409,
+    "question": "What's going on with the children who are jumping, and who is the person they're jumping over?",
+    "chosen_item_id": "409_chosen",
+    "rejected_item_id": "409_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/2307757311.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/2307757311_noun.jpg",
+    "chosen_gold_answer": "Two girls are leaping over another girl, as a smaller girl looks on.",
+    "rejected_gold_answer": "Two girls are leaping over a boy, as a smaller girl looks on."
+  },
+  "434": {
+    "pair_id": 434,
+    "question": "How would you describe the location of the large window in relation to the pen?",
+    "chosen_item_id": "434_chosen",
+    "rejected_item_id": "434_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/left_right/pos/5249006378.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/left_right/neg/5249006378.jpg",
+    "chosen_gold_answer": "The large window is situated to the left of a pen.",
+    "rejected_gold_answer": "The large window is situated to the right of a pen."
+  },
+  "488": {
+    "pair_id": 488,
+    "question": "What do you observe about the dog's fur color and any accessories it might have?",
+    "chosen_item_id": "488_chosen",
+    "rejected_item_id": "488_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/505929313.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/505929313_noun.jpg",
+    "chosen_gold_answer": "The dog has black fur and is standing in shallow water with a pink ball in its mouth.",
+    "rejected_gold_answer": "The dog has brown fur and is standing in shallow water with a pink ball in its mouth."
+  },
+  "520": {
+    "pair_id": 520,
+    "question": "What is the man's position compared to the headphones in the image?",
+    "chosen_item_id": "520_chosen",
+    "rejected_item_id": "520_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/left_right/pos/4834395459.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/left_right/neg/4834395459.jpg",
+    "chosen_gold_answer": "The man is positioned to the right of the headphones.",
+    "rejected_gold_answer": "The man is positioned to the left of the headphones."
+  },
+  "1424": {
+    "pair_id": 1424,
+    "question": "How would you describe the order of the animals as they move through the water?",
+    "chosen_item_id": "1424_chosen",
+    "rejected_item_id": "1424_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/2599444370.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/2599444370_reverse.jpg",
+    "chosen_gold_answer": "A black dog is swimming behind a black cat in a body of water.",
+    "rejected_gold_answer": "A black cat is swimming behind a black dog in a body of water."
+  },
+  "1535": {
+    "pair_id": 1535,
+    "question": "How would you describe the size of the dog as it leaps toward the water?",
+    "chosen_item_id": "1535_chosen",
+    "rejected_item_id": "1535_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/1526181215.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/1526181215_noun.jpg",
+    "chosen_gold_answer": "A small dog with a redhead is jumping into the water.",
+    "rejected_gold_answer": "A big dog with a redhead is jumping into the water."
+  },
+  "1679": {
+    "pair_id": 1679,
+    "question": "What type of skates is the boy using as he slides down the railing?",
+    "chosen_item_id": "1679_chosen",
+    "rejected_item_id": "1679_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/3578477508.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/3578477508_adjective.jpg",
+    "chosen_gold_answer": "A boy wearing skates is sliding down a concrete railing of steps near a pole.",
+    "rejected_gold_answer": "A boy wearing rollerblades is sliding down a concrete railing of steps near a pole."
+  },
+  "1824": {
+    "pair_id": 1824,
+    "question": "What can you say about the setting where the small black dog is running, and is there anything distinctive about how it looks, like a collar?",
+    "chosen_item_id": "1824_chosen",
+    "rejected_item_id": "1824_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/3279025792.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/3279025792_adjective.jpg",
+    "chosen_gold_answer": "A small black dog is running through the white snow.",
+    "rejected_gold_answer": "A small black dog is running through the green grass."
+  },
+  "2286": {
+    "pair_id": 2286,
+    "question": "How are his arms positioned in relation to the tattoos?",
+    "chosen_item_id": "2286_chosen",
+    "rejected_item_id": "2286_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/left_right/pos/4860408066.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/left_right/neg/4860408066.jpg",
+    "chosen_gold_answer": "His arms are positioned to the right of the tattoos.",
+    "rejected_gold_answer": "His arms are positioned to the left of the tattoos."
+  },
+  "3582": {
+    "pair_id": 3582,
+    "question": "How would you describe the shape and color of the metal piece the technician is inspecting?",
+    "chosen_item_id": "3582_chosen",
+    "rejected_item_id": "3582_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/3119988763.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/3119988763_adjective.jpg",
+    "chosen_gold_answer": "The technician in a clean suit is examining a gray, square piece of metal with something in the center.",
+    "rejected_gold_answer": "The technician in a clean suit is examining a black, round piece of metal with something in the center."
+  },
+  "3657": {
+    "pair_id": 3657,
+    "question": "How many girls and branches do you see in the scene?",
+    "chosen_item_id": "3657_chosen",
+    "rejected_item_id": "3657_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/counting/pos/10602072.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/counting/neg/10602072_0.jpg",
+    "chosen_gold_answer": "There are 2 young girls and 6 branches.",
+    "rejected_gold_answer": "There are 1 young girls and 3 branches."
+  },
+  "3811": {
+    "pair_id": 3811,
+    "question": "How many signs and costumes can you spot in the image?",
+    "chosen_item_id": "3811_chosen",
+    "rejected_item_id": "3811_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/counting/pos/3587449716.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/counting/neg/3587449716_6.jpg",
+    "chosen_gold_answer": "There are 3 signs and 3 costumes.",
+    "rejected_gold_answer": "There are 2 signs and 2 costumes."
+  },
+  "4012": {
+    "pair_id": 4012,
+    "question": "How is the child positioned in relation to the dark-haired woman in the picture?",
+    "chosen_item_id": "4012_chosen",
+    "rejected_item_id": "4012_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/left_right/pos/1335519498.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/left_right/neg/1335519498.jpg",
+    "chosen_gold_answer": "The child is positioned to the right of the dark-haired woman.",
+    "rejected_gold_answer": "The child is positioned to the left of the dark-haired woman."
+  },
+  "4506": {
+    "pair_id": 4506,
+    "question": "What are the colors on the tennis ball that's floating near the dog in the lake?",
+    "chosen_item_id": "4506_chosen",
+    "rejected_item_id": "4506_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/408233586.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/408233586_adjective.jpg",
+    "chosen_gold_answer": "A dog is shaking off water in a lake as a red and green tennis ball floats by.",
+    "rejected_gold_answer": "A dog is shaking off water in a lake as a blue and yellow tennis ball floats by."
+  },
+  "6912": {
+    "pair_id": 6912,
+    "question": "Could you describe where the young boy is situated in relation to the soccer field?",
+    "chosen_item_id": "6912_chosen",
+    "rejected_item_id": "6912_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/left_right/pos/3609952704.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/left_right/neg/3609952704.jpg",
+    "chosen_gold_answer": "A young boy is positioned to the right of a soccer field.",
+    "rejected_gold_answer": "A young boy is positioned to the left of a soccer field."
+  },
+  "8279": {
+    "pair_id": 8279,
+    "question": "What can you see in terms of collars or accessories on the dogs as they dash through the field?",
+    "chosen_item_id": "8279_chosen",
+    "rejected_item_id": "8279_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/2298097636.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/2298097636_noun.jpg",
+    "chosen_gold_answer": "A brown dog is running alongside a black dog in a field.",
+    "rejected_gold_answer": "A white dog is running alongside a black dog in a field."
+  },
+  "8935": {
+    "pair_id": 8935,
+    "question": "Who is the woman supervising as they draw a rainbow with markers at the table?",
+    "chosen_item_id": "8935_chosen",
+    "rejected_item_id": "8935_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/3656010396.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/3656010396_noun.jpg",
+    "chosen_gold_answer": "A woman stands over a child who is drawing a picture of a rainbow with brightly colored markers on a piece of paper at a table.",
+    "rejected_gold_answer": "A woman stands over a man who is drawing a picture of a rainbow with brightly colored markers on a piece of paper at a table."
+  },
+  "9195": {
+    "pair_id": 9195,
+    "question": "What color is the Frisbee the man is tossing by the stone monument?",
+    "chosen_item_id": "9195_chosen",
+    "rejected_item_id": "9195_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/254901702.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/254901702_adjective.jpg",
+    "chosen_gold_answer": "The man is positioned near a stone monument and is tossing a yellow Frisbee.",
+    "rejected_gold_answer": "The man is positioned near a stone monument and is tossing a red Frisbee."
+  },
+  "9674": {
+    "pair_id": 9674,
+    "question": "How is the golf ball positioned in relation to the golf glove?",
+    "chosen_item_id": "9674_chosen",
+    "rejected_item_id": "9674_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/up_down/pos/131156353.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/up_down/neg/131156353_2.jpg",
+    "chosen_gold_answer": "The golf ball is situated below the golf glove.",
+    "rejected_gold_answer": "The golf ball is positioned above the golf glove."
+  },
+  "9863": {
+    "pair_id": 9863,
+    "question": "What can you tell about the object in the black dog's mouth and any notable details about its appearance?",
+    "chosen_item_id": "9863_chosen",
+    "rejected_item_id": "9863_rejected",
+    "chosen_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/flickr30k/flickr30k-images/1465666502.jpg",
+    "rejected_image_path": "/root/autodl-tmp/projects/mvc_data/s-vco-main/Flickr30k-Counterfactuals/train_data/dalle_gen_counterfactuals/1465666502_noun.jpg",
+    "chosen_gold_answer": "The black dog comes out of the water with an object held in its teeth.",
+    "rejected_gold_answer": "The black dog comes out of the water with a ball held in its teeth."
+  }
+}

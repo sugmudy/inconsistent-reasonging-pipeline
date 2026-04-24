@@ -1,0 +1,12 @@
+name: support
+template_path: prompts/judge/support.txt
+
+labels:
+  - supports
+  - partially_supports
+  - not_supports
+  - insufficient_reasoning
+
+output_json_keys:
+  - support_label
+  - reason

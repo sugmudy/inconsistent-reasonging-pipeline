@@ -1,0 +1,11 @@
+name: exp_infer_debug_baseline
+
+dataset_jsonl: data/processed/mvc_expanded_debug_20.jsonl
+
+model_config_path: configs/model/qwen25vl7b.yaml
+prompt_config_path: configs/prompt/standard_cot.yaml
+generation_config_path: configs/generation/greedy.yaml
+
+runtime:
+  limit_items: null
+  save_every: 10

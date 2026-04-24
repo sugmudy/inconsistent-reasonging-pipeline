@@ -1,0 +1,20 @@
+2026-04-23 18:10:56 | INFO | run_prepare_data | ========== Start prepare_data ==========
+2026-04-23 18:10:56 | INFO | run_prepare_data | dataset_name=mvc_debug_20
+2026-04-23 18:10:56 | INFO | run_prepare_data | raw_json_path=/root/autodl-tmp/projects/mvc_data/s-vco-main/data/mvc_countercurate_only.json
+2026-04-23 18:10:56 | INFO | run_prepare_data | dataset_root=/root/autodl-tmp/projects/mvc_data/s-vco-main
+2026-04-23 18:10:56 | INFO | run_prepare_data | output_prefix=mvc_expanded_debug_20
+2026-04-23 18:10:56 | INFO | run_prepare_data | Step 1/5: checking raw dataset...
+2026-04-23 18:10:57 | INFO | run_prepare_data | Raw dataset checked. total_records=10284
+2026-04-23 18:10:57 | INFO | run_prepare_data | Step 2/5: expanding mvc pairs...
+2026-04-23 18:10:59 | INFO | run_prepare_data | Expanded finished. expanded_pair_count=10284, expanded_item_count=20568
+2026-04-23 18:10:59 | INFO | run_prepare_data | Step 3/5: sampling dataset...
+2026-04-23 18:10:59 | INFO | run_prepare_data | Sampling finished. sampled_pair_count=20, sampled_item_count=40
+2026-04-23 18:10:59 | INFO | run_prepare_data | Step 4/5: building pair index...
+2026-04-23 18:10:59 | INFO | run_prepare_data | Pair index finished. pair_count=20
+2026-04-23 18:10:59 | INFO | run_prepare_data | Step 5/5: inspecting final dataset...
+2026-04-23 18:10:59 | INFO | run_prepare_data | Inspect finished. item_count=40
+2026-04-23 18:10:59 | INFO | run_prepare_data | Saved processed jsonl to /root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/data/processed/mvc_expanded_debug_20.jsonl
+2026-04-23 18:10:59 | INFO | run_prepare_data | Saved pair index to /root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/data/processed/mvc_expanded_debug_20_pair_index.json
+2026-04-23 18:10:59 | INFO | run_prepare_data | Saved sampled pair ids to /root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/data/sampled/mvc_debug_20_pair_ids.json
+2026-04-23 18:10:59 | INFO | run_prepare_data | Saved prepare summary to /root/autodl-tmp/projects/mvc_data/s-vco-main/inconsistent_reasoning_pipeline/outputs/prepared/mvc_debug_20/prepare_summary.json
+2026-04-23 18:10:59 | INFO | run_prepare_data | ========== prepare_data done ==========
